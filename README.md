@@ -25,7 +25,7 @@ ces données en flux quasi temps réel.
 - exécuter une application PySpark avec spark-submit.
 -
 ## Simulation
-###hdfs dfs -put /capteurs_1.csv /streaming/capteurs
+### hdfs dfs -put /capteurs_1.csv /streaming/capteurs
 <img src="captures/1.png">
 
 ### hdfs dfs -put /capteurs_2.csv /streaming/capteurs
